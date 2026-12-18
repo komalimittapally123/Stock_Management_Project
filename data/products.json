@@ -1,0 +1,42 @@
+[
+  {
+    "product_id": "P001",
+    "name": "rice",
+    "category": "grocery",
+    "price": 2500.0,
+    "quantity": 5,
+    "reorder_level": 5
+  },
+  {
+    "product_id": "P002",
+    "name": "dal",
+    "category": "grocery",
+    "price": 200.0,
+    "quantity": 20,
+    "reorder_level": 5
+  },
+  {
+    "product_id": "P003",
+    "name": "dove",
+    "category": "grocery",
+    "price": 45.0,
+    "quantity": 30,
+    "reorder_level": 4
+  },
+  {
+    "product_id": "P004",
+    "name": "pencil",
+    "category": "grocery",
+    "price": 5.0,
+    "quantity": 100,
+    "reorder_level": 3
+  },
+  {
+    "product_id": "P005",
+    "name": "pen",
+    "category": "grocery",
+    "price": 10.0,
+    "quantity": 100,
+    "reorder_level": 5
+  }
+]

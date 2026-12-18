@@ -1,0 +1,5 @@
+[
+  {"product_id": "P001", "name": "Rice 25kg Bag", "category": "Grocery", "price": 1200.0, "quantity": 44, "reorder_level": 5},
+  {"product_id": "P002", "name": "Sugar 1kg", "category": "Grocery", "price": 45.0, "quantity": 115, "reorder_level": 20},
+  {"product_id": "P003", "name": "Cooking Oil 1L", "category": "Grocery", "price": 130.0, "quantity": 50, "reorder_level": 10}
+]

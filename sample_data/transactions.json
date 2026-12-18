@@ -1,0 +1,11 @@
+[
+  {"transaction_id": "T0001", "product_id": "P001", "transaction_type": "IN",  "quantity": 20,  "date": "2026-12-04 09:00:00"},
+  {"transaction_id": "T0002", "product_id": "P002", "transaction_type": "IN",  "quantity": 100, "date": "2026-12-04 09:02:00"},
+  {"transaction_id": "T0003", "product_id": "P003", "transaction_type": "IN",  "quantity": 30,  "date": "2026-12-04 09:03:00"},
+  {"transaction_id": "T0004", "product_id": "P001", "transaction_type": "OUT", "quantity": 16,  "date": "2026-12-04 14:10:00"},
+  {"transaction_id": "T0005", "product_id": "P002", "transaction_type": "OUT", "quantity": 85,  "date": "2026-12-04 15:20:00"},
+  {"transaction_id": "T0006", "product_id": "P003", "transaction_type": "OUT", "quantity": 30,  "date": "2026-12-04 17:45:00"},
+  {"transaction_id": "T0007", "product_id": "P001", "transaction_type": "IN",  "quantity": 40,  "date": "2026-12-05 10:00:00"},
+  {"transaction_id": "T0008", "product_id": "P002", "transaction_type": "IN",  "quantity": 100, "date": "2026-12-05 10:05:00"},
+  {"transaction_id": "T0009", "product_id": "P003", "transaction_type": "IN",  "quantity": 50,  "date": "2026-12-05 10:08:00"}
+]

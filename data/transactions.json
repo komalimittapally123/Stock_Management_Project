@@ -1,0 +1,65 @@
+[
+  {
+    "transaction_id": "T0001",
+    "product_id": "P001",
+    "transaction_type": "IN",
+    "quantity": 20,
+    "date": "2026-12-17 16:32:41"
+  },
+  {
+    "transaction_id": "T0002",
+    "product_id": "DAL",
+    "transaction_type": "IN",
+    "quantity": 20,
+    "date": "2026-12-17 16:33:08"
+  },
+  {
+    "transaction_id": "T0003",
+    "product_id": "P002",
+    "transaction_type": "IN",
+    "quantity": 20,
+    "date": "2026-12-17 16:35:54"
+  },
+  {
+    "transaction_id": "T0004",
+    "product_id": "3",
+    "transaction_type": "IN",
+    "quantity": 20,
+    "date": "2026-12-17 16:36:27"
+  },
+  {
+    "transaction_id": "T0005",
+    "product_id": "P003",
+    "transaction_type": "IN",
+    "quantity": 30,
+    "date": "2026-12-17 16:37:20"
+  },
+  {
+    "transaction_id": "T0006",
+    "product_id": "P004",
+    "transaction_type": "IN",
+    "quantity": 100,
+    "date": "2026-12-17 16:38:02"
+  },
+  {
+    "transaction_id": "T0007",
+    "product_id": "P005",
+    "transaction_type": "IN",
+    "quantity": 100,
+    "date": "2026-12-17 16:40:57"
+  },
+  {
+    "transaction_id": "T0008",
+    "product_id": "P001",
+    "transaction_type": "IN",
+    "quantity": 20,
+    "date": "2026-12-17 16:41:45"
+  },
+  {
+    "transaction_id": "T0009",
+    "product_id": "P001",
+    "transaction_type": "OUT",
+    "quantity": 35,
+    "date": "2026-12-17 16:42:51"
+  }
+]
